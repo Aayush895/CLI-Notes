@@ -1,0 +1,5 @@
+export const VIEW_NOTES = 'View Notes'
+export const ADD_NOTES = 'Add Notes'
+export const SEARCH_NOTE = 'Search Notes'
+export const DELETE_NOTE = 'Delete Notes'
+export const EXIT = 'EXIT'

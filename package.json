@@ -1,0 +1,25 @@
+{
+  "name": "cli-notes",
+  "version": "1.0.0",
+  "description": "A cli app which will be used for taking notes",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Aayush Kumar Jha",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "chalk-animation": "^2.0.3",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.2",
+    "figlet": "^1.11.0",
+    "inquirer": "^13.4.3",
+    "ora": "^9.4.0",
+    "uuid": "^14.0.0"
+  },
+  "type": "module",
+  "bin": {
+    "boss": "./index.js"
+  }
+}
